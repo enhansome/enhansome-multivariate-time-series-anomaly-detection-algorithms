@@ -63,7 +63,7 @@
             "id": 808587457,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-07-04T03:09:06Z",
+            "last_commit": "2026-11-29T11:08:05Z",
             "open_issues": 3,
             "owner": "ruiking04",
             "repo": "CutAddPaste",
@@ -356,7 +356,7 @@
             "open_issues": 7,
             "owner": "17000cyh",
             "repo": "IMDiffusion",
-            "stars": 117,
+            "stars": 118,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:47.676Z"
@@ -2913,7 +2913,7 @@
             "open_issues": 20,
             "owner": "khundman",
             "repo": "telemanom",
-            "stars": 1206,
+            "stars": 1208,
             "topics": [
               "anomaly-detection",
               "deep-learning",
@@ -2933,7 +2933,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:43:45.354Z",
+    "last_updated": "2026-11-29T23:03:40.280Z",
     "original_repository_info": {
       "archived": false,
       "description": "This repository contains a reading list of papers on multivariate time series anomaly detection. This repository is still being continuously improved.",
