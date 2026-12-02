@@ -1851,7 +1851,7 @@
             "open_issues": 1,
             "owner": "thedatumorg",
             "repo": "VUS",
-            "stars": 101,
+            "stars": 102,
             "topics": [
               "accuracy-score",
               "anomaly-detection",
@@ -2275,7 +2275,7 @@
             "open_issues": 0,
             "owner": "lzz19980125",
             "repo": "awesome-time-series-segmentation-papers",
-            "stars": 549,
+            "stars": 550,
             "topics": [
               "anomaly-detection",
               "awesome",
@@ -2578,7 +2578,7 @@
             "open_issues": 9,
             "owner": "perslev",
             "repo": "U-Time",
-            "stars": 322,
+            "stars": 324,
             "topics": [
               "deep-learning",
               "fully-convolutional-networks",
@@ -2778,7 +2778,7 @@
             "open_issues": 0,
             "owner": "lzz19980125",
             "repo": "awesome-time-series-segmentation-papers",
-            "stars": 549,
+            "stars": 550,
             "topics": [
               "anomaly-detection",
               "awesome",
@@ -2913,7 +2913,7 @@
             "open_issues": 20,
             "owner": "khundman",
             "repo": "telemanom",
-            "stars": 1208,
+            "stars": 1209,
             "topics": [
               "anomaly-detection",
               "deep-learning",
@@ -2933,7 +2933,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:40:11.433Z",
+    "last_updated": "2026-12-02T14:23:58.959Z",
     "original_repository_info": {
       "archived": false,
       "description": "This repository contains a reading list of papers on multivariate time series anomaly detection. This repository is still being continuously improved.",
