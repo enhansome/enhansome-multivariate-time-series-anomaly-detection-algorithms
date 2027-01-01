@@ -172,7 +172,7 @@
             "open_issues": 0,
             "owner": "kaist-dmlab",
             "repo": "DualTF",
-            "stars": 29,
+            "stars": 30,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:47.676Z"
@@ -519,7 +519,7 @@
             "open_issues": 10,
             "owner": "xuhongzuo",
             "repo": "DeepOD",
-            "stars": 578,
+            "stars": 580,
             "topics": [
               "anomaly-detection",
               "deep-anomaly-detection",
@@ -544,7 +544,7 @@
             "open_issues": 1,
             "owner": "xuhongzuo",
             "repo": "couta",
-            "stars": 76,
+            "stars": 77,
             "topics": [
               "anomaly-detection",
               "one-class-classification",
@@ -765,7 +765,7 @@
             "open_issues": 1,
             "owner": "dawnvince",
             "repo": "EasyTSAD",
-            "stars": 130,
+            "stars": 131,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:47.676Z"
@@ -813,7 +813,7 @@
             "open_issues": 13,
             "owner": "zqhang",
             "repo": "MTGFLOW",
-            "stars": 81,
+            "stars": 82,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:47.676Z"
@@ -855,7 +855,7 @@
             "open_issues": 6,
             "owner": "Yu-Lingrui",
             "repo": "DTAAD",
-            "stars": 78,
+            "stars": 79,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:47.676Z"
@@ -1107,7 +1107,7 @@
             "open_issues": 2,
             "owner": "mononitogoswami",
             "repo": "tsad-model-selection",
-            "stars": 88,
+            "stars": 89,
             "topics": [
               "anomaly-detection",
               "machine-learning",
@@ -1155,7 +1155,7 @@
             "open_issues": 24,
             "owner": "DAMO-DI-ML",
             "repo": "KDD2023-DCdetector",
-            "stars": 274,
+            "stars": 273,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:47.676Z"
@@ -1224,7 +1224,7 @@
             "open_issues": 3,
             "owner": "sheoyon-jhin",
             "repo": "PAD",
-            "stars": 11,
+            "stars": 12,
             "topics": [
               "anomalydetection",
               "kdd2023",
@@ -1457,7 +1457,7 @@
             "open_issues": 1,
             "owner": "xuhongzuo",
             "repo": "deep-iforest",
-            "stars": 117,
+            "stars": 116,
             "topics": [
               "anomaly-detection",
               "isolation-forest",
@@ -1723,7 +1723,7 @@
             "open_issues": 5,
             "owner": "huankoh",
             "repo": "CST-GL",
-            "stars": 90,
+            "stars": 91,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:47.676Z"
@@ -1819,7 +1819,7 @@
             "open_issues": 5,
             "owner": "thedatumorg",
             "repo": "TSB-UAD",
-            "stars": 224,
+            "stars": 226,
             "topics": [
               "anomaly-detection",
               "anomaly-detection-algorithm",
@@ -1851,7 +1851,7 @@
             "open_issues": 1,
             "owner": "thedatumorg",
             "repo": "VUS",
-            "stars": 102,
+            "stars": 104,
             "topics": [
               "accuracy-score",
               "anomaly-detection",
@@ -1900,7 +1900,7 @@
             "open_issues": 34,
             "owner": "thuml",
             "repo": "Anomaly-Transformer",
-            "stars": 1049,
+            "stars": 1050,
             "topics": [
               "anomaly-detection",
               "deep-learning",
@@ -2204,7 +2204,7 @@
             "open_issues": 79,
             "owner": "datamllab",
             "repo": "tods",
-            "stars": 1665,
+            "stars": 1664,
             "topics": [
               "anomaly-detection",
               "automl",
@@ -2254,7 +2254,7 @@
             "open_issues": 48,
             "owner": "d-ailin",
             "repo": "GDN",
-            "stars": 615,
+            "stars": 614,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:47.676Z"
@@ -2272,10 +2272,10 @@
             "language": "MATLAB",
             "license": "GPL-3.0",
             "last_commit": "2026-10-07T11:10:10Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "lzz19980125",
             "repo": "awesome-time-series-segmentation-papers",
-            "stars": 550,
+            "stars": 549,
             "topics": [
               "anomaly-detection",
               "awesome",
@@ -2445,7 +2445,7 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2025-07-31T18:20:05Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "alan-turing-institute",
             "repo": "TCPDBench",
             "stars": 148,
@@ -2554,7 +2554,7 @@
             "open_issues": 31,
             "owner": "NetManAIOps",
             "repo": "OmniAnomaly",
-            "stars": 960,
+            "stars": 964,
             "topics": [
               "code",
               "dataset"
@@ -2680,7 +2680,7 @@
             "open_issues": 20,
             "owner": "LiDan456",
             "repo": "MAD-GANs",
-            "stars": 585,
+            "stars": 584,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:47.676Z"
@@ -2775,10 +2775,10 @@
             "language": "MATLAB",
             "license": "GPL-3.0",
             "last_commit": "2026-10-07T11:10:10Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "lzz19980125",
             "repo": "awesome-time-series-segmentation-papers",
-            "stars": 550,
+            "stars": 549,
             "topics": [
               "anomaly-detection",
               "awesome",
@@ -2819,7 +2819,7 @@
             "open_issues": 25,
             "owner": "NetManAIOps",
             "repo": "donut",
-            "stars": 479,
+            "stars": 480,
             "topics": [
               "code"
             ]
@@ -2913,7 +2913,7 @@
             "open_issues": 20,
             "owner": "khundman",
             "repo": "telemanom",
-            "stars": 1209,
+            "stars": 1213,
             "topics": [
               "anomaly-detection",
               "deep-learning",
@@ -2933,7 +2933,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T14:23:58.959Z",
+    "last_updated": "2027-01-01T22:40:18.620Z",
     "original_repository_info": {
       "archived": false,
       "description": "This repository contains a reading list of papers on multivariate time series anomaly detection. This repository is still being continuously improved.",
